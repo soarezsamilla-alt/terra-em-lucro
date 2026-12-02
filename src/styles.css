@@ -43,6 +43,12 @@
   --color-cream: var(--cream);
   --color-leaf: var(--leaf);
   --color-sand: var(--sand);
+  --color-tf-bg: var(--tf-bg);
+  --color-tf-title: var(--tf-title);
+  --color-tf-text: var(--tf-text);
+  --color-tf-gold: var(--tf-gold);
+  --color-tf-soft: var(--tf-soft);
+  --color-tf-pill: var(--tf-pill);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -88,6 +94,13 @@
   --cream: oklch(0.96 0.02 95);
   --leaf: oklch(0.62 0.14 145);
   --sand: oklch(0.91 0.035 88);
+  /* Seção Transformação */
+  --tf-bg: #f6f1e7;
+  --tf-title: #1f3d2b;
+  --tf-text: #4a5a4e;
+  --tf-gold: #e0a526;
+  --tf-soft: #eef0e4;
+  --tf-pill: #dfe8d6;
   --chart-1: oklch(0.48 0.11 150);
   --chart-2: oklch(0.66 0.17 52);
   --chart-3: oklch(0.38 0.06 60);
