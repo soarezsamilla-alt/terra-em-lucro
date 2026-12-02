@@ -58,7 +58,7 @@ export function UpsellDialog({ open, onOpenChange }: UpsellDialogProps) {
           </span>
           <DialogTitle className="text-center font-display text-[1.05rem] font-extrabold uppercase leading-tight">
             Leve o Plano Completo com{" "}
-            <span className="text-primary">33% de desconto</span>
+            <span className="text-primary">29% de desconto</span>
           </DialogTitle>
           <DialogDescription className="text-center text-[11px] leading-snug">
             Por menos de R$ 10 a mais você desbloqueia os 6 bônus que ensinam a

@@ -26,7 +26,7 @@ export const PRECOS = {
   basicoDe: "R$97,90",
   basicoPor: "R$9,90",
   completoDe: "R$197,90",
-  completoPor: "R$29,90",
+  completoPor: "R$27,90",
   ctaPrincipal: "QUERO OS +100 PROJETOS AGORA",
   bonusTotal: "R$207,40",
   /** Preço promocional do upsell exibido ao clicar no Plano Básico. */
