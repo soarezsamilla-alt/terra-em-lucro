@@ -42,8 +42,8 @@ function Index() {
       <Produto />
       <Bonus />
       <ProvaVisual
-        titulo="Pare de procurar projetos espalhados por aí"
-        subtitulo="Tenha em mãos a maior biblioteca de plantas de sítios e chácaras do Brasil"
+        titulo="Veja por dentro tudo o que você vai receber"
+        subtitulo="Projetos completos com medidas reais, mais os guias de água e irrigação, plantas companheiras e muito mais: tudo num só lugar."
         fluxoContinuo
       />
       <ComoFunciona />
