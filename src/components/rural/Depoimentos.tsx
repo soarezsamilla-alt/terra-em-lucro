@@ -12,6 +12,7 @@ import dep02 from "@/assets/depoimentos/dep-02.webp";
 import dep03 from "@/assets/depoimentos/dep-03.webp";
 import dep04 from "@/assets/depoimentos/dep-04.webp";
 import dep05 from "@/assets/depoimentos/dep-05.webp";
+import dep06 from "@/assets/depoimentos/dep-06.webp";
 
 const DEPOIMENTOS_IMG: readonly string[] = [
   dep01,
@@ -19,6 +20,7 @@ const DEPOIMENTOS_IMG: readonly string[] = [
   dep03,
   dep04,
   dep05,
+  dep06,
 ];
 
 export function Depoimentos() {
@@ -43,8 +45,8 @@ export function Depoimentos() {
                   <img
                     src={src}
                     alt={`Depoimento de cliente ${i + 1}`}
-                    width={768}
-                    height={1376}
+                    width={940}
+                    height={1611}
                     loading="lazy"
                     className="w-full object-contain"
                   />
