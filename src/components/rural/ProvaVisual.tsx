@@ -84,9 +84,16 @@ export function ProvaVisual({
   );
 
 
+  // Menos slides por vez = imagens maiores.
+  const baseSlide = fluxoContinuo
+    ? "basis-2/3 sm:basis-1/2 lg:basis-1/3"
+    : imagensGrandes
+      ? "basis-4/5 sm:basis-1/2 lg:basis-1/3"
+      : "basis-1/2 sm:basis-1/3 lg:basis-1/4";
+
   return (
     <section className="bg-secondary px-4 py-14">
-      <div className="mx-auto max-w-5xl">
+      <div className={fluxoContinuo ? "mx-auto max-w-6xl" : "mx-auto max-w-5xl"}>
         <h2 className="text-center text-2xl sm:text-3xl">{titulo}</h2>
         <p className="mx-auto mt-2 max-w-xl text-center text-sm text-muted-foreground">
           {subtitulo}
@@ -99,14 +106,7 @@ export function ProvaVisual({
         >
           <CarouselContent className={fluxoContinuo ? "pointer-events-none touch-pan-y" : undefined}>
             {AMOSTRAS.map((src, i) => (
-              <CarouselItem
-                key={src}
-                className={
-                  imagensGrandes
-                    ? "basis-4/5 sm:basis-1/2 lg:basis-1/3"
-                    : "basis-1/2 sm:basis-1/3 lg:basis-1/4"
-                }
-              >
+              <CarouselItem key={src} className={baseSlide}>
                 <figure className="overflow-hidden rounded-xl border border-border bg-card shadow-card">
                   <img
                     src={src}
