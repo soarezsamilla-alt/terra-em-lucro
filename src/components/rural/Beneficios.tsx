@@ -54,23 +54,23 @@ export function Beneficios() {
           Chega de improvisar: aqui você executa com clareza.
         </p>
 
-        <div className="mt-10 grid grid-cols-1 gap-5 text-left sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto mt-8 grid max-w-sm grid-cols-1 gap-4 text-left sm:max-w-2xl lg:max-w-5xl sm:grid-cols-2 lg:grid-cols-4">
           {CARDS.map(({ Ilustracao, titulo, texto }, i) => (
             <article
               key={titulo}
               className="overflow-hidden rounded-2xl border border-tf-pill bg-card"
             >
-              <div className="h-36 bg-tf-soft">
+              <div className="h-28 bg-tf-soft">
                 <Ilustracao />
               </div>
-              <div className="p-5">
+              <div className="p-4">
                 <span className="inline-block rounded-md bg-tf-gold/25 px-2 py-0.5 font-display text-xs font-bold text-tf-title">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-3 font-display text-lg font-bold leading-snug text-tf-title">
+                <h3 className="mt-2 font-display text-base font-bold leading-snug text-tf-title">
                   {titulo}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-tf-text">{texto}</p>
+                <p className="mt-1.5 text-sm leading-snug text-tf-text">{texto}</p>
               </div>
             </article>
           ))}
