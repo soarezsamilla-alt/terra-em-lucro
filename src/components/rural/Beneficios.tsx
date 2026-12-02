@@ -76,13 +76,7 @@ export function Beneficios() {
           ))}
         </div>
 
-        <a
-          href="#precos"
-          className="mt-10 inline-flex h-12 items-center justify-center rounded-full bg-tf-gold px-8 font-display text-sm font-extrabold tracking-wide text-tf-title shadow-cta transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tf-title"
-        >
-          QUERO MEU PROJETO AGORA
-        </a>
-        <p className="mt-3 text-xs text-tf-text">+100 projetos · Medidas reais · Acesso vitalício</p>
+        <p className="mt-8 text-xs text-tf-text">+100 projetos · Medidas reais · Acesso vitalício</p>
       </div>
     </section>
   );
