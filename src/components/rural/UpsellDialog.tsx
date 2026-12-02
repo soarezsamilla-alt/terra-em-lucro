@@ -7,7 +7,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import heroMockup from "@/assets/hero-mockup.webp";
+import upsellMockup from "@/assets/upsell-mockup.webp";
 import {
   CHECKOUT_UPSELL_RECUSA_URL,
   CHECKOUT_UPSELL_URL,
@@ -68,9 +68,9 @@ export function UpsellDialog({ open, onOpenChange }: UpsellDialogProps) {
         </DialogHeader>
 
         <img
-          src={heroMockup}
+          src={upsellMockup}
           alt="Mockup do Plano Completo Rural Planner com todos os bônus"
-          width={1536}
+          width={1478}
           height={1024}
           loading="lazy"
           className="mx-auto mt-2.5 w-full max-w-[170px] animate-soft-pulse"
