@@ -6,6 +6,7 @@ import { Contador } from "@/components/rural/Contador";
 import { UpsellDialog } from "@/components/rural/UpsellDialog";
 import { CHECKOUT_COMPLETO_URL, PRECOS } from "@/lib/rural-config";
 import { Check, X } from "lucide-react";
+import selosPagamento from "@/assets/selos-pagamento.webp";
 
 const BULLETS_BASICO = [
   { texto: "+100 projetos completos", incluso: true },
@@ -79,6 +80,7 @@ export function Precos() {
             >
               QUERO O BÁSICO
             </Button>
+            <img src={selosPagamento} alt="Pagamento seguro: Wiapy, Pix, Visa e Mastercard" width={570} height={57} loading="lazy" className="mx-auto mt-3 h-auto w-4/5 max-w-[240px]" />
           </article>
 
           {/* Plano Completo */}
@@ -122,6 +124,7 @@ export function Precos() {
             <Button asChild variant="cta" size="xl" className="mt-5 h-10 w-full animate-cta-pulse px-4 text-xs sm:text-sm">
               <a href={CHECKOUT_COMPLETO_URL}>Quero o Plano Completo</a>
             </Button>
+            <img src={selosPagamento} alt="Pagamento seguro: Wiapy, Pix, Visa e Mastercard" width={570} height={57} loading="lazy" className="mx-auto mt-3 h-auto w-4/5 max-w-[240px]" />
 
           </article>
         </div>
