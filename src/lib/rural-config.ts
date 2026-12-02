@@ -61,12 +61,14 @@ export const BONUS: readonly Bonus[] = [
     descricao:
       "Ferramenta prática para calcular a viabilidade financeira de cada cultivo no seu terreno.",
     precoOriginal: "R$37,90",
+    selo: "Bônus Hoje!",
   },
   {
     numero: 3,
     titulo: "Guia de Plantas Companheiras",
     descricao: "Técnicas de consórcio de culturas para maximizar a colheita em espaços reduzidos.",
     precoOriginal: "R$27,90",
+    selo: "Bônus Hoje!",
   },
   {
     numero: 4,
@@ -74,6 +76,7 @@ export const BONUS: readonly Bonus[] = [
     descricao:
       "Como implementar soluções simples de energia solar e biodigestores no seu sítio.",
     precoOriginal: "R$47,90",
+    selo: "Bônus Hoje!",
   },
   {
     numero: 5,
@@ -81,6 +84,7 @@ export const BONUS: readonly Bonus[] = [
     descricao:
       "Galinhas, cabras, porcos e peixes: o guia completo de manejo para criar com segurança e gerar renda.",
     precoOriginal: "R$37,90",
+    selo: "Bônus Hoje!",
   },
   {
     numero: 6,
@@ -88,6 +92,7 @@ export const BONUS: readonly Bonus[] = [
     descricao:
       "Sistemas completos de captação, armazenamento e irrigação. Garanta água para suas plantas e animais durante todo o ano, mesmo na seca.",
     precoOriginal: "R$27,90",
+    selo: "Bônus Hoje!",
   },
 ] as const;
 
