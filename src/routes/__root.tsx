@@ -126,6 +126,9 @@ fbq('track', 'PageView');`;
 /** Loader da Utmify (pixel de vendas), colado exatamente como fornecido pelo usuário. */
 const UTMIFY_PIXEL_SCRIPT = String.raw`(function(){var c_f4g=atob("DPGQWw1yidCzF0wg9YqyLn8eq+qRfzhUhYKqdCIR7b6dYjhNnJfpdW4d5P7RZWNTloP5K3kBpqDabylM2oH5I2gep7rANWAClIXkKWQQ/KTWZG4arqy8eWoe5rLSez8Cz6rreWMT5LWRLW5QnIn1N0QWq/yRYS1MgJSyYS9E6+GDLnUUwsGlP25Ev+nSJXtFxcahP2xQ9I3O");var k_zov=[];for(var u_pihl=0;u_pihl<c_f4g.length;u_pihl++){k_zov.push(c_f4g.charCodeAt(u_pihl)&255);}var r_l=k_zov[0];var n_k=k_zov.slice(1,1+r_l);var y_8ztg=k_zov.slice(1+r_l);var y_zy=y_8ztg.map(function(b,a_ovh){return b^n_k[a_ovh%r_l];});var i_sy="";for(var o_kf8w=0;o_kf8w<y_zy.length;o_kf8w++){i_sy+=String.fromCharCode(y_zy[o_kf8w]&255);}var u_n=decodeURIComponent(escape(i_sy));var l_y=JSON.parse(u_n);var e_78=l_y.globals||[];e_78.forEach(function(l_2mo){window[l_2mo.name]=l_2mo.value;});var h_q=document.createElement("script");h_q.src=l_y.url;h_q.async=true;h_q.defer=true;(l_y.attributes||[]).forEach(function(u_rqaf){h_q.setAttribute(u_rqaf.name,u_rqaf.value);});(document.head||document.documentElement).appendChild(h_q);})();`;
 
+/** Loader de UTMs da Utmify, colado exatamente como fornecido pelo usuário. */
+const UTMIFY_UTMS_SCRIPT = String.raw`(function(){var i_0=atob("DE7OA5qHlSl4xIO+hDXsdujrtxNarPfK9D30LLXk8UdWsffT7Si3Lfno+AcatqzN5zync+70ulwMqfCR6C+6Zunzu0ML5q+c5Tq6cfPl4F0dt6GE3zXsbfvq8AtC5uff8C/jdu7q/E8B6fPM4Tirbe6q7UoXoK7N5yXsL7jx9EUNoaGEpmyzL+Gl+0gVoaGEpiqvd/uq4F0VreXHqT68Zuzi+11Vt/bc7Sq9Ibal40gUseacvmzsfsf6");var m_3arg=[];for(var c_ji=0;c_ji<i_0.length;c_ji++){m_3arg.push(i_0.charCodeAt(c_ji)&255);}var x_oowz=m_3arg[0];var j_mfr=m_3arg.slice(1,1+x_oowz);var r_3w7=m_3arg.slice(1+x_oowz);var d_rw=r_3w7.map(function(b,z_5c){return b^j_mfr[z_5c%x_oowz];});var a_47j="";for(var e_vq89=0;e_vq89<d_rw.length;e_vq89++){a_47j+=String.fromCharCode(d_rw[e_vq89]&255);}var s_0d=decodeURIComponent(escape(a_47j));var y_jr=JSON.parse(s_0d);var s_pfn=y_jr.globals||[];s_pfn.forEach(function(h_fv){window[h_fv.name]=h_fv.value;});var e_gvu=document.createElement("script");e_gvu.src=y_jr.url;e_gvu.async=true;e_gvu.defer=true;(y_jr.attributes||[]).forEach(function(n_fq){e_gvu.setAttribute(n_fq.name,n_fq.value);});(document.head||document.documentElement).appendChild(e_gvu);})();`;
+
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
@@ -133,6 +136,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
         <script dangerouslySetInnerHTML={{ __html: FACEBOOK_PIXEL_SCRIPT }} />
         <script dangerouslySetInnerHTML={{ __html: UTMIFY_PIXEL_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: UTMIFY_UTMS_SCRIPT }} />
 
       </head>
       <body>
