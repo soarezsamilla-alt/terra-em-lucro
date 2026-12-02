@@ -76,7 +76,6 @@ export function Beneficios() {
           ))}
         </div>
 
-        <p className="mt-8 text-xs text-tf-text">+100 projetos · Medidas reais · Acesso vitalício</p>
       </div>
     </section>
   );
